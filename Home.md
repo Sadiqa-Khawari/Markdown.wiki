@@ -2,7 +2,7 @@
 Markdowm-kielen avulla voidaan luoda dokumentteja, jotka sisältävät tekstejä, kuvia ja hyperlinkkejä. Muotoilu perustuu yksinkertaisiin muotoilumerkkeihin eli tageihin. Kielen avulla tehtyjä dokumentteja voi upottaa **Web-sivuille**. Myös suosittu ilmanen muistiinpanosovellus **Obsidian** perustuu Markdown-kielen.
 
 
-![](C:\Users\Khawari.Sadiqa\OneDrive - Raision seudun koulutuskuntayhtymä\Documents\ShareX\Screenshots\2025-01\chrome_jDmAStYxmS.png)
+
 
 _Obsidian perustuu myös Markdown-kieleen.-
 
@@ -28,4 +28,4 @@ Huoneen pinta-ala on 25 m<sup>2</sup>
 
 H<sup>2</sup>O on veden kemiallinen kaava
 
-> :bulb: Kätevä tapa tuottaa koodia on varastaa se kaverilta tai pistää Github COpilot varastamaan se. Näin saa tehdä!
+> :bulb: Kätevä tapa tuottaa koodia on varastaa se kaverilta tai pistää Github Copilot varastamaan se. Näin saa tehdä!
