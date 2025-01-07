@@ -20,4 +20,11 @@ print("Hippopotamus")
 Arvo 1 | Arvo 2
 Arvo A | Arvo B
 
+# HTML -tagit
+Markdown-koodin joukkoon voi myös kirjoittaa **HTML (Hyper Text Markup Languge)**
+Githubissa normalit Markdown-kielen ylä- ja alandeksit eivät toimi, vaan ne pitää korvata HTML- targeilla, esim:
+
+Huoneen pinta-ala on 25 m<sup>2</sup>
+
+H<sup>2</sup>O on veden kemiallinen kaava
 
