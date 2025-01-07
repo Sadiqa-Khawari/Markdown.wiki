@@ -28,3 +28,4 @@ Huoneen pinta-ala on 25 m<sup>2</sup>
 
 H<sup>2</sup>O on veden kemiallinen kaava
 
+> :bulb: Kätevä tapa tuottaa koodia on varastaa se kaverilta tai pistää Github COpilot varastamaan se. Näin saa tehdä!
